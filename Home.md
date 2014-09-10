@@ -23,6 +23,11 @@ Samples/
  サンプルデータとユーザープログラムへの組み込み例です。
 ```
 
+## Pull Request について
+Pull Request は大歓迎です！  
+リクエスト送信前にIssue化しておく必要はありません。  
+変更内容はコミット時のコメントに記入していただければ十分です。
+
 ## コンバータのビルド手順
  - [こちらをご覧ください](https://github.com/SpriteStudio/SSPlayerForCCH/wiki/%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%81%AE%E3%83%93%E3%83%AB%E3%83%89%E6%89%8B%E9%A0%86)
 
