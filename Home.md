@@ -6,6 +6,9 @@ SpriteStudio Player for Cocos2d-x/CoronaSDK/HTML5
 本ソフトウェアは [SpriteStudio](http://www.webtech.co.jp/spritestudio/)から出力された ssax ファイルを Cocos2d-x /
 CoronaSDK / HTML5 上で利用するためのコンバータと、コンバータにより出力したデータを再生するためのプレイヤープログラムのパッケージです。
 
+## ご注意
+入力に指定できる SSAX ファイルのバージョンは ver.4 未満のものには対応していません。
+
 ## フォルダ構成
 
 ```
@@ -21,7 +24,7 @@ Samples/
 ```
 
 ## コンバータのビルド手順
-  https://github.com/SpriteStudio/SSPlayerForCCH/blob/master/README.md
+ - [こちらをご覧ください](https://github.com/SpriteStudio/SSPlayerForCCH/wiki/%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%81%AE%E3%83%93%E3%83%AB%E3%83%89%E6%89%8B%E9%A0%86)
 
-## ご注意
-入力に指定できる SSAX ファイルのバージョンは ver.4 未満のものには対応していません。
+## 謝辞
+- CCSpriteBatchNode 対応のコードはL.T.SOFTWARE様よりご提供いただきました。
