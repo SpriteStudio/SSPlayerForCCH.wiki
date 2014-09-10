@@ -9,7 +9,7 @@
 ### [コンバータのビルド方法](https://github.com/SpriteStudio/SSPlayerForCCH/wiki/%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%81%AE%E3%83%93%E3%83%AB%E3%83%89%E6%89%8B%E9%A0%86)
 
 ### プレイヤーの使い方
- - [Cocos2d-x]()
+ - [Cocos2d-x](https://github.com/SpriteStudio/SSPlayerForCCH/wiki/Cocos2d-x-%E3%83%97%E3%83%AC%E3%82%A4%E3%83%A4%E3%83%BC%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)
  - [Corona SDK]()
  - [HTML5]()
 
