@@ -2,6 +2,7 @@
 
 ### [概要](https://github.com/SpriteStudio/SSPlayerForCCH/wiki)
 - [ライセンス](https://github.com/SpriteStudio/SSPlayerForCCH/blob/master/LICENSE)
+- [ご注意](https://github.com/SpriteStudio/SSPlayerForCCH/wiki#%E3%81%94%E6%B3%A8%E6%84%8F)
 - [PullRequest について](https://github.com/SpriteStudio/SSPlayerForCCH/wiki#pull-request-%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
 
 ### [OPTPiX SpriteStudio 5 から利用する場合の手順](#ss5_to_player)
