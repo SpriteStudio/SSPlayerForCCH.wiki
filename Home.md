@@ -15,7 +15,7 @@ CoronaSDK / HTML5 上で利用するためのコンバータと、コンバー�
  こちらは今後も継続して更新していきますので、特別な理由がない場合は新しいプレイヤーの利用をお勧めしています。
 - 入力に指定できる SSAX ファイルのバージョンは ver.4 未満のものには対応していません。
 
-## <a name="ss5_to_player">OPTPiX SpriteStudio 5 から利用する場合の手順
+## <a name="ss5_to_player">OPTPiX SpriteStudio 5 からの利用手順
 
 1. OPTPiX SpriteStudio 5 の「プロジェクトの設定」→「エクスポート」→「アニメーションデータのフォーマット」を「SSAX」に設定しOKボタンを押します。
 1. メニューから「エクスポート」を選択します。
