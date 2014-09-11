@@ -15,6 +15,19 @@ CoronaSDK / HTML5 上で利用するためのコンバータと、コンバー�
  こちらは今後も継続して更新していきますので、特別な理由がない場合は新しいプレイヤーの利用をお勧めしています。
 - 入力に指定できる SSAX ファイルのバージョンは ver.4 未満のものには対応していません。
 
+## OPTPiX SpriteStudio 5 から利用する場合の手順
+
+1. OPTPiX SpriteStudio 5 の「プロジェクトの設定」→「エクスポート」→「アニメーションデータのフォーマット」を「SSAX」に設定しOKボタンを押します。
+1. メニューから「エクスポート」を選択します。
+1. 再生させたいアニメーションを選択し、出力先フォルダを指定してOKボタンを押します。
+1. 出力された .ssax ファイルを変換します。  
+  詳細は[コンバータの使い方](https://github.com/SpriteStudio/SSPlayerForCCH/wiki/%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)をご覧ください。
+1. プレイヤー側で変換したデータを指定し再生します。  
+  詳細は下記のうち該当するプレイヤーの説明をご覧ください。
+ - [Cocos2d-x](https://github.com/SpriteStudio/SSPlayerForCCH/wiki/HowToUseCocos2dxPlayer)
+ - [Corona SDK](https://github.com/SpriteStudio/SSPlayerForCCH/wiki/HowToUseCoronaSDKPlayer)
+ - [HTML5](https://github.com/SpriteStudio/SSPlayerForCCH/wiki/HowToUseHTML5Player)
+
 ## フォルダ構成
 
 ```
