@@ -21,7 +21,8 @@ CoronaSDK / HTML5 上で利用するためのコンバータと、コンバー�
 1. メニューから「エクスポート」を選択します。
 1. 再生させたいアニメーションを選択し、出力先フォルダを指定してOKボタンを押します。
 1. 出力された .ssax ファイルを変換します。  
-  詳細は[コンバータの使い方](https://github.com/SpriteStudio/SSPlayerForCCH/wiki/%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)をご覧ください。
+  詳細は[コンバータの使い方](https://github.com/SpriteStudio/SSPlayerForCCH/wiki/%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)をご覧ください。  
+  1.で既に SSAX 以外を指定して利用されていた方は[こちら](https://github.com/SpriteStudio/SSPlayerForCCH/wiki/%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9#optpix-spritestudio-5-%E3%81%AE%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E3%83%95%E3%82%A9%E3%83%BC%E3%83%9E%E3%83%83%E3%83%88%E3%81%AB%E5%AF%BE%E5%BF%9C%E3%81%97%E3%81%9F%E3%82%AA%E3%83%97%E3%82%B7%E3%83%A7%E3%83%B3)もご覧ください。
 1. プレイヤー側で変換したデータを指定し再生します。  
   詳細は下記のうち該当するプレイヤーの説明をご覧ください。
  - [Cocos2d-x](https://github.com/SpriteStudio/SSPlayerForCCH/wiki/HowToUseCocos2dxPlayer)
