@@ -1,4 +1,6 @@
-## [マニュアル](https://github.com/SpriteStudio/SSPlayerForCCH/wiki)
+### ダウンロード
+- [安定版](https://github.com/SpriteStudio/SSPlayerForCCH/archive/master.zip)
+- [最新の開発版](https://github.com/SpriteStudio/SSPlayerForCCH/archive/develop.zip)
 
 ### 概要
 - [ライセンス](https://github.com/SpriteStudio/SSPlayerForCCH/blob/master/LICENSE)
