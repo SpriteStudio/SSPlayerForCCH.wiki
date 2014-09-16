@@ -99,7 +99,7 @@ Pull Request は大歓迎です！
  - 詳細を Leave a comment に記入して、
  - [Submit new issue] を押して完了です。
 
-## 謝辞
+## <a name="acknowledgement">謝辞
 - CCSpriteBatchNode 対応のコードはL.T.SOFTWARE様よりご提供いただきました。
 
 ==============================================================================
