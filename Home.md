@@ -1,5 +1,10 @@
-SpriteStudio Player for Cocos2d-x/CoronaSDK/HTML5
-=================
+==============================================================================
+
+# SpriteStudio Player for Cocos2d-x/CoronaSDK/HTML5 1.0.0
+
+  Copyright(C) Web Technology Corp. All rights reserved.
+
+==============================================================================
 
 ## 概要
 
