@@ -86,7 +86,7 @@ Pull Request は大歓迎です！
 変更内容はコミット時のコメントに記入していただければ十分です。
 
 ## <a name="inquiry">お問い合わせ
-1. [こちら](https://github.com/SpriteStudio/SSPlayerForCCH/issues?state=open)で既に同じ内容のIssueが無いかご確認ください。  
+1. [こちら](https://github.com/SpriteStudio/SSPlayerForCCH/issues?state=open)で既に同じ内容の投稿(Issue)が無いかご確認ください。  
  その際にページ左の Labels で対象を絞り込めます。  
  各ラベルの意味は以下の通りです。  
  #### 内容
