@@ -24,5 +24,5 @@
 
 ### [サンプルデータについて](https://github.com/SpriteStudio/SSPlayerForCCH/wiki#about_sample)
 
-### お問い合わせ
+### [お問い合わせ](https://github.com/SpriteStudio/SSPlayerForCCH/wiki#inquiry)
 - [不具合/要望のご報告](https://github.com/SpriteStudio/SSPlayerForCCH/wiki#%E4%B8%8D%E5%85%B7%E5%90%88%E8%A6%81%E6%9C%9B%E3%81%AE%E3%81%94%E5%A0%B1%E5%91%8A)
