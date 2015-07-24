@@ -86,6 +86,12 @@ Pull Request は大歓迎です！
 変更内容はコミット時のコメントに記入していただければ十分です。
 
 ## <a name="inquiry">お問い合わせ
+
+### <a href="https://github.com/SpriteStudio/SSPlayerForCCH/issues?labels=question" target="_blank">FAQ</a>
+- (重要)投稿した内容について  
+投稿した内容は全て一版に公開されますので個人情報や機密情報を記載しないようにご注意ください。  
+各プレイヤー、各ツールにはそれぞれのIssueへ投稿してください。
+
 1. [こちら](https://github.com/SpriteStudio/SSPlayerForCCH/issues?state=open)で既に同じ内容の投稿(Issue)が無いかご確認ください。  
  その際にページ左の Labels で対象を絞り込めます。  
  各ラベルの意味は以下の通りです。  
