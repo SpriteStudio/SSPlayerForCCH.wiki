@@ -85,11 +85,12 @@ Pull Request は大歓迎です！
 リクエスト送信前にIssue化しておく必要はありません。  
 変更内容はコミット時のコメントに記入していただければ十分です。
 
-## 不具合/要望のご報告
+## <a name="inquiry">お問い合わせ
 1. [こちら](https://github.com/SpriteStudio/SSPlayerForCCH/issues?state=open)で既に同じ内容のIssueが無いかご確認ください。  
  その際にページ左の Labels で対象を絞り込めます。  
  各ラベルの意味は以下の通りです。  
  #### 内容
+ - [question] 質問
  - [bug] 不具合
  - [improvement] 改善要望
  - [critical] 致命的なもの
