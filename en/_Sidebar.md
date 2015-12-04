@@ -4,8 +4,8 @@
 
 ### Introduction
 - [License](https://github.com/SpriteStudio/SSPlayerForCCH/blob/master/LICENSE)
-- [Notice](https://github.com/SpriteStudio/SSPlayerForCCH/wiki/en#Notice)
-- [About PullRequest](https://github.com/SpriteStudio/SSPlayerForCCH/wiki/en#pull-request-%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
+- [Notice](https://github.com/SpriteStudio/SSPlayerForCCH/wiki/en#notice)
+- [About PullRequest](https://github.com/SpriteStudio/SSPlayerForCCH/wiki/en#about-pull-request)
 - [Acknowledgement](https://github.com/SpriteStudio/SSPlayerForCCH/wiki/en#acknowledgement)
 
 ### How to use
