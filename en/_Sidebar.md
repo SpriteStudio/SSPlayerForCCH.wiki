@@ -24,4 +24,4 @@
 
 ### [About Sample](https://github.com/SpriteStudio/SSPlayerForCCH/wiki/en#about_sample)
 
-### [Inquiry](https://github.com/SpriteStudio/SSPlayerForCCH/wiki/en#inquiry)
+### [Inquiry](https://github.com/SpriteStudio/SSPlayerForCCH/wiki/en#_inquiry)
