@@ -96,22 +96,26 @@ You do not need to make an issue before you request, instead of it, please write
 Please write a comment if you have some additional information when you find the same issue.
 
 ### How to post a question/bug report/request.
-- **Please read the followings before you post.**  
+
+#### **Please read the followings before you post.**  
   - (IMPORTANT)About subject  
   The all of contents you post are public and anybody can see it.  
   Therefore, please be careful to post personal and/or secret information.  
   - Your GitHub account is required to post an issue.
-  - If you don't have your account, refer to [GitHub Account Setup](https://git-scm.com/book/en/v2/GitHub-Account-Setup-and-Configuration).
+  - If you don't have your account, create your account referring to <a href="https://git-scm.com/book/en/v2/GitHub-Account-Setup-and-Configuration" target="_blank">GitHub Account Setup</a>.
   - About the other players, tools, visit <a href="https://ssl.webtech.co.jp/form/inquiry_spritestudio_en_parse.php" target="_blank">here</a>.
 
-- Post
-1. Write a summary in "Title" with version number (e.g. v1.2.3) at the top.
-1. Write a description in "Leave a comment".
-1. Push [Submit new issue] button to finish.
- - Please wait for a while until support person gives an answer.
-  - <a href="https://github.com/SpriteStudio/SSPlayerForCCH/issues/new" target="_blank">Create a new Issue</a>.
+#### Steps To Post  
 
-- How to send an attachment.
+1. Write a summary in "Title" with version number (e.g. v1.2.3) at the top.
+2. Write a description in "Leave a comment".
+3. Push [Submit new issue] button to finish.
+
+<a href="https://github.com/SpriteStudio/SSPlayerForCCH/issues/new" target="_blank">Create a new Issue</a>.
+
+Please be patient and wait for a while until support person gives an answer to you.
+
+#### With an attachment
   - Send an email to Web Technology Support address `github-spritestudio@webtech.co.jp` with file attachment.
  - <a href="mailto:github-spritestudio@webtech.co.jp?subject=[SSPlayerForCCH]Inquiry&body=Issue%20URL:%0d%0a*Please copy and paste the issue URL after you post.">Click here to open your mailer.</a>  
  - **Please make sure that "To" address equals the above address.**
