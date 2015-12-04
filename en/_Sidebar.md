@@ -10,17 +10,17 @@
 
 ### How to use
 - [Steps from OPTPiX SpriteStudio 5](https://github.com/SpriteStudio/SSPlayerForCCH/wiki/en#ss5_to_player)
-- [コンバータの使い方](https://github.com/SpriteStudio/SSPlayerForCCH/wiki/%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)
-- プレイヤーの使い方
- - [Cocos2d-x](https://github.com/SpriteStudio/SSPlayerForCCH/wiki/HowToUseCocos2dxPlayer)
- - [Corona SDK](https://github.com/SpriteStudio/SSPlayerForCCH/wiki/HowToUseCoronaSDKPlayer)
- - [HTML5](https://github.com/SpriteStudio/SSPlayerForCCH/wiki/HowToUseHTML5Player)
-- ユーティリティの使い方
+- [Converter](https://github.com/SpriteStudio/SSPlayerForCCH/wiki/en/ConverterReadme.en.txt)
+- Players
+ - [Cocos2d-x](https://github.com/SpriteStudio/SSPlayerForCCH/wiki/en/Cocos2dxPlayerReadme.en.txt)
+ - [Corona SDK](https://github.com/SpriteStudio/SSPlayerForCCH/wiki/en/CoronaPlayerReadme.en.txt)
+ - [HTML5](https://github.com/SpriteStudio/SSPlayerForCCH/wiki/en/HTML5PlayerReadme.en.txt)
+- ユーティリティの使い方 Utilities
  - [Cocos2d-x](https://github.com/SpriteStudio/SSPlayerForCCH/wiki/HowToUseCocos2dxUtility)
  - [Corona SDK](https://github.com/SpriteStudio/SSPlayerForCCH/wiki/HowToUseCoronaSDKUtility)
  - [HTML5](https://github.com/SpriteStudio/SSPlayerForCCH/wiki/HowToUseHTML5Utility)
 
-### [コンバータのビルド方法](https://github.com/SpriteStudio/SSPlayerForCCH/wiki/%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%81%AE%E3%83%93%E3%83%AB%E3%83%89%E6%89%8B%E9%A0%86)
+### [コンバータのビルド方法 How to build converter](https://github.com/SpriteStudio/SSPlayerForCCH/wiki/%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%81%AE%E3%83%93%E3%83%AB%E3%83%89%E6%89%8B%E9%A0%86)
 
 ### [About Sample](https://github.com/SpriteStudio/SSPlayerForCCH/wiki/en#about_sample)
 
