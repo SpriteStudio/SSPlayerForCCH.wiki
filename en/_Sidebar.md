@@ -1,4 +1,4 @@
-### ダウンロード
+### Downloads
 - [Stable](https://github.com/SpriteStudio/SSPlayerForCCH/archive/master.zip)
 - [Lastest develop](https://github.com/SpriteStudio/SSPlayerForCCH/archive/develop.zip)
 
