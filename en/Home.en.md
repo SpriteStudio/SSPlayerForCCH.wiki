@@ -114,8 +114,8 @@ Please write a comment if you have some additional information when you find the
 - How to send an attachment.
   - Send an email to Web Technology Support address `github-spritestudio@webtech.co.jp` with file attachment.
  - <a href="mailto:github-spritestudio@webtech.co.jp?subject=[SSPlayerForCCH]Inquiry&body=Issue%20URL:%0d%0a*Please copy and paste the issue URL after you post.">Click here to open your mailer.</a>  
- - ** Please make sure that "To" address equals the above address.**
- - ** If the attachment contains important data, please zip it and send us the password separately. **
+ - **Please make sure that "To" address equals the above address.**
+ - **If the attachment contains important data, please zip it and send us the password separately.**
 
 ## <a name="acknowledgement">Acknowledgment
 - CCSpriteBatchNode support is provided by L.T.SOFTWARE.
@@ -130,5 +130,3 @@ Copyright(C) Web Technology Corp.
 
 * SpriteStudio and Web Technology are the registered trademarks of Web Technology Corp.
 * Other product names are registered trademarks or trademarks of their respective companies.
-
-[End of TEXT]
