@@ -109,6 +109,7 @@ Pull Request is always welcome!
 You do not need to make an issue before you request, instead of it, please write a comment about changes when you commit.
 
 ## <a name="_inquiry">Inquiry
+[](注意："inquiry" doesn't work as anchor so added "_")
 
 ### <a href="https://github.com/SpriteStudio/SSPlayerForCCH/issues" target="_blank">Please look into the FAQ to find out the same issue.</a>
 <a href="https://github.com/SpriteStudio/SSPlayerForCCH/labels/question" target="_blank">Show questions only in Issues.</a>  
