@@ -23,13 +23,34 @@ This software package contains a converter to use ssax files exported from
 
 ## <a name="ss5_to_player">Steps to export from OPTPiX SpriteStudio 5 to SSPlayer
 
-1. Go to File menu -> Project Settings -> Export -> Animation data format and select "SSAX" and push OK button.
+### Configuration
+
+1. Go to "File" menu -> "Project Settings..."  
+ 1-1. Go to "Export" page -> "Animation data format" and select "SSAX".  
+ 1-2. Go to "Compatibility" page.  
+  1-2-1. Check "Limit to Ver.4 compatible functions".  
+  1-2-2. Select a Player in the followings which you use in "Playback target platform".  
+   - SSP for Cocos2d-x
+   - SSP for Corona SDK
+   - SSP for HTML5
+2. Push OK button.
+
+Please take a look at the [compatibility sheet](https://docs.google.com/spreadsheets/d/1mdBaMO6QUVNh6cpvN7WeA5BDknqBgtwkl2QUUFTEuEE/) between SpriteStudio 5 and SSPlayer for ~
+
+### Export
+
 1. Select "Export" via Project menu.
 1. Select animations you want to playback.
 1. Specify Export folder and push OK button.
+
+### Convert
+
 1. Convert .ssax file.
   For more information, see [How to convert](https://github.com/SpriteStudio/SSPlayerForCCH/wiki/%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9).  
   If you have already used with another animation format, see [here](https://github.com/SpriteStudio/SSPlayerForCCH/wiki/%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9#optpix-spritestudio-5-%E3%81%AE%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E3%83%95%E3%82%A9%E3%83%BC%E3%83%9E%E3%83%83%E3%83%88%E3%81%AB%E5%AF%BE%E5%BF%9C%E3%81%97%E3%81%9F%E3%82%AA%E3%83%97%E3%82%B7%E3%83%A7%E3%83%B3).  
+
+### Playback
+
 1. On player program, specify the animation data and playback it.  
   For more information, see the description below which you use.  
  - [Cocos2d-x](https://github.com/SpriteStudio/SSPlayerForCCH/wiki/en/Cocos2dxPlayerReadme.en.txt)
