@@ -32,9 +32,9 @@ This software package contains a converter to use ssax files exported from
   If you have already used with another animation format, see [here](https://github.com/SpriteStudio/SSPlayerForCCH/wiki/%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9#optpix-spritestudio-5-%E3%81%AE%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E3%83%95%E3%82%A9%E3%83%BC%E3%83%9E%E3%83%83%E3%83%88%E3%81%AB%E5%AF%BE%E5%BF%9C%E3%81%97%E3%81%9F%E3%82%AA%E3%83%97%E3%82%B7%E3%83%A7%E3%83%B3).  
 1. On player program, specify the animation data and playback it.  
   For more information, see the description below which you use.  
- - [Cocos2d-x](https://github.com/SpriteStudio/SSPlayerForCCH/wiki/HowToUseCocos2dxPlayer)
- - [Corona SDK](https://github.com/SpriteStudio/SSPlayerForCCH/wiki/HowToUseCoronaSDKPlayer)
- - [HTML5](https://github.com/SpriteStudio/SSPlayerForCCH/wiki/HowToUseHTML5Player)
+ - [Cocos2d-x](https://github.com/SpriteStudio/SSPlayerForCCH/wiki/en/Cocos2dxPlayerReadme.en.txt)
+ - [Corona SDK](https://github.com/SpriteStudio/SSPlayerForCCH/wiki/en/CoronaPlayerReadme.en.txt)
+ - [HTML5](https://github.com/SpriteStudio/SSPlayerForCCH/wiki/en/HTML5PlayerReadme.en.txt)
 
 ## File structure
 
