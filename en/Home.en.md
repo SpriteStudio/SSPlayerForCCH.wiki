@@ -116,10 +116,13 @@ Please write a comment if you have some additional information when you find the
 Please be patient and wait for a while until support person gives an answer to you.
 
 #### With an attachment
-  - Send an email to Web Technology Support address `github-spritestudio@webtech.co.jp` with file attachment.
- - <a href="mailto:github-spritestudio@webtech.co.jp?subject=[SSPlayerForCCH]Inquiry&body=Issue%20URL:%0d%0a*Please copy and paste the issue URL after you post.">Click here to open your mailer.</a>  
- - **Please make sure that "To" address equals the above address.**
- - **If the attachment contains important data, please zip it and send us the password separately.**
+
+Send an email to Web Technology Support address `github-spritestudio@webtech.co.jp` with a file attachment.
+
+<a href="mailto:github-spritestudio@webtech.co.jp?subject=[SSPlayerForCCH]Inquiry&body=Issue%20URL:%0d%0a*Please copy and paste the issue URL after you post.">Click here to open your mailer.</a>  
+
+- **Please make sure that "To" address equals the above address.**
+- **If the attachment contains important data, please zip it and send us the password separately.**
 
 ## <a name="acknowledgement">Acknowledgment
 - CCSpriteBatchNode support is provided by L.T.SOFTWARE.
