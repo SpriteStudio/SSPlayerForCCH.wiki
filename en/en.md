@@ -35,7 +35,7 @@ This software package contains a converter to use ssax files exported from
    - SSP for HTML5
 2. Push OK button.
 
-Please take a look at the [compatibility sheet](https://docs.google.com/spreadsheets/d/1mdBaMO6QUVNh6cpvN7WeA5BDknqBgtwkl2QUUFTEuEE/) between SpriteStudio 5 and SSPlayer for ~
+Please take a look at the <a href="https://docs.google.com/spreadsheets/d/1mdBaMO6QUVNh6cpvN7WeA5BDknqBgtwkl2QUUFTEuEE/">compatibility sheet</a> between SpriteStudio 5 and SSPlayer for ~
 
 ### Export
 
