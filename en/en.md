@@ -8,9 +8,8 @@
 
 ## Introduction
 
-This software package contains a converter to use ssax files exported from 
-[SpriteStudio](http://www.webtech.co.jp/eng/spritestudio/) on Cocos2d-x / CoronaSDK / HTML5 and a player program to play data
-exported by the converter.
+This software package contains a converter to use ssax files exported from
+[SpriteStudio](http://www.webtech.co.jp/eng/spritestudio/) on Cocos2d-x / CoronaSDK / HTML5 and a player program to play data exported by the converter.
 
 ## Notice
 
@@ -29,10 +28,10 @@ exported by the converter.
 1. Select animations you want to playback.
 1. Specify Export folder and push OK button.
 1. Convert .ssax file.
-  For more information, see [How to convert](https://github.com/SpriteStudio/SSPlayerForCCH/wiki/%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9).
-  If you have already used with another animation format, see [here](https://github.com/SpriteStudio/SSPlayerForCCH/wiki/%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9#optpix-spritestudio-5-%E3%81%AE%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E3%83%95%E3%82%A9%E3%83%BC%E3%83%9E%E3%83%83%E3%83%88%E3%81%AB%E5%AF%BE%E5%BF%9C%E3%81%97%E3%81%9F%E3%82%AA%E3%83%97%E3%82%B7%E3%83%A7%E3%83%B3).
-1. On player program, specify the animation data and playback it.
-  For more information, see the description below which you use.
+  For more information, see [How to convert](https://github.com/SpriteStudio/SSPlayerForCCH/wiki/%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9).  
+  If you have already used with another animation format, see [here](https://github.com/SpriteStudio/SSPlayerForCCH/wiki/%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9#optpix-spritestudio-5-%E3%81%AE%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E3%83%95%E3%82%A9%E3%83%BC%E3%83%9E%E3%83%83%E3%83%88%E3%81%AB%E5%AF%BE%E5%BF%9C%E3%81%97%E3%81%9F%E3%82%AA%E3%83%97%E3%82%B7%E3%83%A7%E3%83%B3).  
+1. On player program, specify the animation data and playback it.  
+  For more information, see the description below which you use.  
  - [Cocos2d-x](https://github.com/SpriteStudio/SSPlayerForCCH/wiki/HowToUseCocos2dxPlayer)
  - [Corona SDK](https://github.com/SpriteStudio/SSPlayerForCCH/wiki/HowToUseCoronaSDKPlayer)
  - [HTML5](https://github.com/SpriteStudio/SSPlayerForCCH/wiki/HowToUseHTML5Player)
@@ -79,14 +78,13 @@ EditableData/
 ```
 ### Notes
 
-All of sample data are converted with v1.0.6 converter.
-Therefore, if you want to playback sample on other version,
-you need to reconvert the source data with the version you want to use.
-Source data are inside "EditableData" folder.
+All of sample data are converted with v1.0.6 converter.  
+Therefore, if you want to playback sample on other version, you need to reconvert the source data with the version you want to use.  
+Source data are inside "EditableData" folder.  
 
 ## About Pull Request
 
-Pull Request is always welcome!
+Pull Request is always welcome!  
 You do not need to make an issue before you request, instead of it, please write a comment about changes when you commit.
 
 ## <a name="inquiry">Inquiry
@@ -97,38 +95,45 @@ You do not need to make an issue before you request, instead of it, please write
 <a href="https://github.com/SpriteStudio/SSPlayerForCCH/labels/request" target="_blank">Show requests only in Issues.</a>  
 Please write a comment if you have some additional information when you find the same issue.
 
-### How to post a question/bug repoort/request.
-- **Please read the followings before you post.**  
-  - (IMPORTANT)About subject
-  The all of contents you post are public and anybody can see it.
-  Therefore, please be careful to post personal and/or secret information.
+### How to post a question/bug report/request.
+
+#### **Please read the followings before you post.**  
+  - (IMPORTANT)About subject  
+  The all of contents you post are public and anybody can see it.  
+  Therefore, please be careful to post personal and/or secret information.  
   - Your GitHub account is required to post an issue.
-  - If you don't have your account, refer to [GitHub Account Setup](https://git-scm.com/book/en/v2/GitHub-Account-Setup-and-Configuration).
+  - If you don't have your account, create your account referring to <a href="https://git-scm.com/book/en/v2/GitHub-Account-Setup-and-Configuration" target="_blank">GitHub Account Setup</a>.
   - About the other players, tools, visit <a href="https://ssl.webtech.co.jp/form/inquiry_spritestudio_en_parse.php" target="_blank">here</a>.
 
-- Post
-1. Write a summary in "Title" with version number (e.g. v1.2.3) at the top.
-1. Write a description in "Leave a comment".
-1. Push [Submit new issue] button to finish.
- - Please wait for a while until support person gives an answer.
-  - <a href="https://github.com/SpriteStudio/SSPlayerForCCH/issues/new" target="_blank">Create a new Issue</a>.
+#### Steps To Post  
 
-- How to send an attachment.
-  - Send an email to Web Technology Support address `github-spritestudio@webtech.co.jp` with file attachment.
- - <a href="mailto:github-spritestudio@webtech.co.jp?subject=[SSPlayerForCCH]Inquiry&body=Issue%20URL:%0d%0a*Please copy and paste the issue URL after you post.">Click here to open your mailer.</a>  
- - ** * Please make sure that "To" address equals the above address.**
- - ** * If the attachment contains important data, please zip it and send us the password separately. **
+1. Write a summary in "Title" with version number (e.g. v1.2.3) at the top.
+2. Write a description in "Leave a comment".
+3. Push [Submit new issue] button to finish.
+
+<a href="https://github.com/SpriteStudio/SSPlayerForCCH/issues/new" target="_blank">Create a new Issue</a>.
+
+Please be patient and wait for a while until support person gives an answer to you.
+
+#### With an attachment
+
+Send an email to Web Technology Support address `github-spritestudio@webtech.co.jp` with a file attachment.
+
+<a href="mailto:github-spritestudio@webtech.co.jp?subject=[SSPlayerForCCH]Inquiry&body=Issue%20URL:%0d%0a*Please copy and paste the issue URL after you post.">Click here to open your mailer.</a>  
+
+- **Please make sure that "To" address equals the above address.**
+- **If the attachment contains important data, please zip it and send us the password separately.**
 
 ## <a name="acknowledgement">Acknowledgment
 - CCSpriteBatchNode support is provided by L.T.SOFTWARE.
 
 ==============================================================================
-Web Technology Corp.
-http://www.webtech.co.jp/
-Copyright(C) 2003-2013 Web Technology Corp.
+
+Web Technology Corp.  
+http://www.webtech.co.jp/  
+Copyright(C) Web Technology Corp.  
+
 ==============================================================================
 
 * SpriteStudio and Web Technology are the registered trademarks of Web Technology Corp.
 * Other product names are registered trademarks or trademarks of their respective companies.
-
-[End of TEXT]
