@@ -17,8 +17,8 @@ This software package contains a converter to use ssax files exported from
 - You can modify and use this software as you like.
  - Please confirm [the license agreement](https://github.com/SpriteStudio/SSPlayerForCCH/blob/master/LICENSE) before you use.
  - Refer to [How to build converter](https://github.com/SpriteStudio/SSPlayerForCCH/wiki/%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%81%AE%E3%83%93%E3%83%AB%E3%83%89%E6%89%8B%E9%A0%86) if you want to modify the converter.
-- There is a [new player for Cocos2d-x](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/Cocos2dx)
- - This new version supports new OPTPiX SpriteStudio 5 features and will be up-to-date, so please use the version unless you have any special reason.
+- There is a [new player for Cocos2d-x](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/Cocos2dx).  
+  This new version supports new OPTPiX SpriteStudio 5 features and will be up-to-date, so please use the version unless you have any special reason.  
 - SSAX files earlier than version 4 are not supported for input.
 
 ## <a name="ss5_to_player">Steps to export from OPTPiX SpriteStudio 5 to SSPlayer
@@ -110,7 +110,7 @@ You do not need to make an issue before you request, instead of it, please write
 
 ## <a name="inquiry">Inquiry
 
-### <a href="https://github.com/SpriteStudio/SSPlayerForCCH/issues" target="_blank">Please look into the FAQ to find out the same issue before you post.</a>
+### <a href="https://github.com/SpriteStudio/SSPlayerForCCH/issues" target="_blank">Please look into the FAQ to find out the same issue.</a>
 <a href="https://github.com/SpriteStudio/SSPlayerForCCH/labels/question" target="_blank">Show questions only in Issues.</a>  
 <a href="https://github.com/SpriteStudio/SSPlayerForCCH/labels/bug" target="_blank">Show bugs only in Issues.</a>  
 <a href="https://github.com/SpriteStudio/SSPlayerForCCH/labels/request" target="_blank">Show requests only in Issues.</a>  
@@ -128,7 +128,7 @@ Please write a comment if you have some additional information when you find the
 
 #### Steps To Post  
 
-1. Write a summary in "Title" with version number (e.g. v1.2.3) at the top.
+1. Write a summary in "Title" with version number (e.g. v1.2.3) at the beginning.
 2. Write a description in "Leave a comment".
 3. Push [Submit new issue] button to finish.
 
