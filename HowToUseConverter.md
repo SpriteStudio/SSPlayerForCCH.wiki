@@ -89,7 +89,7 @@ Those files store the array of referenced images and animation data.
 
 ### Appropriate options for the Animation data format of OPTPiX SpriteStudio 5.
 
-For those who choose a format other than SSA/SSAX on Settings -> General -> Export -> Animation data format on OPTPiX SpriteStudio 5, please refer the following options.
+For those who choose a format other than SSA/SSAX on Settings -> General -> Export -> Animation data format on OPTPiX SpriteStudio 5, please specify the following for each type.
 
 - SSP for Cocos2d-x(.c)
  `SsToCocos2d -i NewAnimation_anime_1.ssax --cf`
