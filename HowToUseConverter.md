@@ -10,20 +10,22 @@ Run command prompt for Windows or open terminal for Mac with following parameter
 SSCONV  -i input filename1(.ssax)[, input filename2...] [filelist file(.ssf)] [-o output filename]
 ```
 
-`SSCONV` の部分には利用するコンバータのファイル名(下記のいずれか)が入ります。  
+The keyword `SSCONV` is supposed to be replaced with the one of the following converter name which you use.
 
-- Cocos2d-x の場合 `SsToCocos2d`
-- Corona SDK の場合 `SsToCorona`
-- HTML5 の場合 `SsToHtml5`
+- `SsToCocos2d` for Cocos2d-x player(.ssba/.c)
+- `SsToCorona` for Corona SDK(.lua)
+- `SsToHtml5` for HTML5(.json/.js)
 
-以降は、適宜置き換えて読んで下さい。
+Please replace it as you read proper.
 
-##### 入力ファイルについて
+##### About input file.
 
-1. OPTPiX SpriteStudio 5 で作成する場合  
- SSAX 形式でエクスポートした .ssax ファイルを指定してください。
+1. If you use OPTPiX SpriteStudio 5, specify the exported .ssax file.
+ - To export .ssax file, go to Project Settings -> General -> Export -> Animation data format and choose "SSAX."
 
-2. SpriteStudio4 で作成する場合  
+2. If you use SpriteStudio4.  
+ **Sorry for Japanese only**
+ ```
  モーションデータの保存で、(.ssax) を選択し、SSAX保存時のオプションで  
   **□SpriteStudioPlayer for Unity 3D 用の情報を出力する**  
  にチェックを付けた状態で出力して、コンバータに指定して下さい。  
@@ -34,6 +36,7 @@ SSCONV  -i input filename1(.ssax)[, input filename2...] [filelist file(.ssf)] [-
  - .ssf ファイルについて  
   SpriteStudio4 のファイル→ファイルリスト出力で作成できる .ssf ファイルです。  
   出力する要素は"イメージ"のみで構いません。
+ ```
 
 ##### 出力ファイルについて
 
