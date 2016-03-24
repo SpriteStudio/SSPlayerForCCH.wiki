@@ -38,32 +38,32 @@ Please replace it as you read proper.
   出力する要素は"イメージ"のみで構いません。
  ```
 
-##### 出力ファイルについて
+##### About output file
 
-出力されるファイル形式はコンバータによって異なります。
+The file type is determined by converter.
 
 ```
- SsToCocos2d  .ssba、.c(C言語のソース形式 -c オプション)
+ SsToCocos2d  .ssba、.c(C language array -c option)
  SsToCorona   .lua
- SsToHTML5    .js .json(-j オプション)
+ SsToHTML5    .js .json(-j option)
 ```
 
-例）
+e.g.)
+In the case
 ```
 SsToCocos2d -i test1.ssax test2.ssax -o outfile
 ```
-とした場合、
 
-outfile.ssba というバイナリファイルが出力されます。
-"-o outfile" 部分を省略すると test1.ssba test2.ssba が出力されます。
+The output file is "outfile.ssba" formatted as binary.
+If you omit the part of "-o outfile", test1.ssba test2.ssba are output.
 
-このファイルの中には参照画像ファイルの配列とアニメーション情報の配列が定義されています。
+Those files store the array of referenced images and animation data.
 
-##### 注意
-- 出力ファイルの保存先はカレントフォルダになります。
-- 出力ファイルが既存の場合は無条件で上書きされます。
+##### Notice
+- Output destination is always current folder.
+- Output file is always overwritten without any confirmation.
 
-#### オプション
+#### Options
 
 - SsToCocos2d 固有の指定
  - -b または --bf：バイナリ形式(.ssba)で出力します
