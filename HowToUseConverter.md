@@ -87,23 +87,21 @@ Those files store the array of referenced images and animation data.
 - Others  
   To see version number and available options, simply type SSCONV or SSCONV --help and push Enter key.
 
-### OPTPiX SpriteStudio 5 のアニメーションデータのフォーマットに対応したオプション
+### Appropriate options for the Animation data format of OPTPiX SpriteStudio 5.
 
-OPTPiX SpriteStudio 5 の「プロジェクトの設定」→「エクスポート」→「アニメーションデータのフォーマット」で
-SSA/SSAX 以外を選択して利用していた方は、下記を参考にして下さい。  
-フォーマットの各選択項目に相当するコンバータのオプションを示したものです。
+For those who choose a format other than SSA/SSAX on Settings -> General -> Export -> Animation data format on OPTPiX SpriteStudio 5, please refer the following options.
 
-- SSP for Cocos2d-x(.c) の場合  
+- SSP for Cocos2d-x(.c)
  `SsToCocos2d -i NewAnimation_anime_1.ssax --cf`
 
-- SSP for Cocos2d-x(.ssba) の場合  
+- SSP for Cocos2d-x(.ssba)
  `SsToCocos2d -i NewAnimation_anime_1.ssax`
 
-- SSP for Corona SDK(.lua) の場合  
+- SSP for Corona SDK(.lua)
  `SsToCorona -i NewAnimation_anime_1.ssax`
 
-- SSP for HTML5 (.js) の場合  
+- SSP for HTML5 (.js)
  `SsToHtml5 -i NewAnimation_anime_1.ssax`
 
-- SSP for HTML5 (.json) の場合  
+- SSP for HTML5 (.json)
  `SsToHtml5 -i NewAnimation_anime_1.ssax --json`
