@@ -65,17 +65,17 @@ Those files store the array of referenced images and animation data.
 
 #### Options
 
-- SsToCocos2d 固有の指定
- - -b または --bf：バイナリ形式(.ssba)で出力します
- - -c または --cf：C言語のテーブルとして出力します
- - -a または --affine：Cocos2d-x のアフィン変換APIを利用して座標変換を行います。  
-  ※スケールのかかった回転パーツの描画結果などが SS5 相当になります。
- - -m または --nm：画像ファイルのパスを修正せずそのまま格納します。
+- SsToCocos2d specific options
+ - -b or --bf：Output as binary(.ssba).
+ - -c or --cf：Output as C language array.
+ - -a or --affine：Output for using Cocos2d-x's affine transform.
+  * The result of scaled and rotated parts draw is the same with OPTPiX SpriteStudio 5.
+ - -m or --nm：Stores image file path as is without any modification.
 
-- SsToCorona 固有の指定
- - -m または --module：lua のモジュールとして保存します。
- - -n または --nosuffix：アニメーション変数名に"_animation"を追加しないようにします。
- - -u または --nonull：NULLパーツを出力しないようにします。
+- SsToCorona specific options
+ - -m or --module：Output as lua module.
+ - -n or --nosuffix：Not append "_animation" to animation variable name.
+ - -u or --nonull：Not output NULL parts.
 
 - SsToHTML5 固有の指定
  - -j または --json：JSON形式で出力します。
