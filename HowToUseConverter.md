@@ -77,16 +77,15 @@ Those files store the array of referenced images and animation data.
  - -n or --nosuffix：Not append "_animation" to animation variable name.
  - -u or --nonull：Not output NULL parts.
 
-- SsToHTML5 固有の指定
- - -j または --json：JSON形式で出力します。
- - -n または --nosuffix：アニメーション変数名に"_animation"を追加しないようにします。
+- SsToHTML5 specific options
+ - -j or --json：Output as JSON.
+ - -n or --nosuffix：Not append "_animation" to animation variable name.
 
-- エンコードの指定方法  
-  -e または --encoding オプションで UTF8/UTF8N/SJIS のいずれかを指定します。
+- Encoding  
+  -e or --encoding option with the one of UTF8/UTF8N/SJIS arguments to specify character encoding.
 
-- その他  
-  コマンドプロンプトで SSCONV または、SSCONV --help と入力しEnterを押すことで  
-  バージョン番号と利用可能なオプションを見ることが出来ます。
+- Others  
+  To see version number and available options, simply type SSCONV or SSCONV --help and push Enter key.
 
 ### OPTPiX SpriteStudio 5 のアニメーションデータのフォーマットに対応したオプション
 
