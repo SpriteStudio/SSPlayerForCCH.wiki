@@ -10,7 +10,7 @@
 
 ### How to use
 - [Steps from OPTPiX SpriteStudio 5](https://github.com/SpriteStudio/SSPlayerForCCH/wiki/en#ss5_to_player)
-- [Converter](https://github.com/SpriteStudio/SSPlayerForCCH/wiki/en/HowToUseConverter.en.md)
+- [Converter](https://github.com/SpriteStudio/SSPlayerForCCH/wiki/HowToUseConverter.en)
 - Players
  - [Cocos2d-x](https://github.com/SpriteStudio/SSPlayerForCCH/wiki/en/Cocos2dxPlayerReadme.en.txt)
  - [Corona SDK](https://github.com/SpriteStudio/SSPlayerForCCH/wiki/en/CoronaPlayerReadme.en.txt)
