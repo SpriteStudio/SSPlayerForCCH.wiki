@@ -40,7 +40,7 @@ Please replace it as you read proper.
 
 ##### About output file
 
-The file type is determined by converter.
+The file type is determined by converter and a given option.
 
 ```
  SsToCocos2d  .ssba、.c(C language array -c option)
@@ -49,13 +49,13 @@ The file type is determined by converter.
 ```
 
 e.g.)
-In the case
+In the case below,
 ```
 SsToCocos2d -i test1.ssax test2.ssax -o outfile
 ```
 
 The output file is "outfile.ssba" formatted as binary.
-If you omit the part of "-o outfile", test1.ssba test2.ssba are output.
+If you omit the part of "-o outfile", output files are test1.ssba test2.ssba.
 
 Those files store the array of referenced images and animation data.
 
