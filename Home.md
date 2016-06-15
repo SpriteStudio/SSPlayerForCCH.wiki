@@ -18,8 +18,8 @@ CoronaSDK / HTML5 上で利用するためのコンバータと、コンバー�
  - コンバータを改修する場合は、[コンバータのビルド方法](https://github.com/SpriteStudio/SSPlayerForCCH/wiki/%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%81%AE%E3%83%93%E3%83%AB%E3%83%89%E6%89%8B%E9%A0%86)を参考にしてください。
 - Cocos2d-x 用プレイヤーのみ[新しいプレイヤー](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/Cocos2dx)を提供しています。  
  こちらはOPTPiX SpriteStudio 5 の新機能に対応しており、今後も継続して更新していきますので、特別な理由がない場合は新しいプレイヤーを利用してください。
-- 入力に指定できる SSAX ファイルのバージョンは ver.4 未満のものには対応していません。
-### 使用できるアトリビュートはSpriteStudio4と同等になります。インスタンス、エフェクトには対応しておりません。  
+- 入力に指定できる SSAX ファイルのバージョンは ver.4 未満のものには対応していません。  
+# 使用できるアトリビュートはSpriteStudio4と同等になります。インスタンス、エフェクトには対応しておりません。  
 
 ## <a name="ss5_to_player">OPTPiX SpriteStudio 5 からの利用手順
 
