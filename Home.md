@@ -21,7 +21,7 @@ CoronaSDK / HTML5 上で利用するためのコンバータと、コンバー�
 ### 使用できるアトリビュートはSpriteStudio4と同等になります。  インスタンスパーツ、エフェクトパーツの出力には対応しておりませんのでご注意ください。  
 
 ## SpriteStudio5 対応プレイヤーについて
-- SpriteStudio5の機能に対応したプレイヤープログラムは[ヘルプセンター](http://www.webtech.co.jp/help/ja/spritestudio/download/forprogrammer/)に掲載されておりますSS5Player For ～となります。  
+SpriteStudio5の機能に対応したプレイヤープログラムは[ホームページ内のヘルプセンター](http://www.webtech.co.jp/help/ja/spritestudio/download/forprogrammer/)に掲載されておりますSS5Player for ～となります。  
  こちらはOPTPiX SpriteStudio 5 の新機能に対応しており、今後も継続して更新していきますので、特別な理由がない場合は新しいプレイヤーを利用してください。
 
 ## <a name="ss5_to_player">OPTPiX SpriteStudio 5 からの利用手順
